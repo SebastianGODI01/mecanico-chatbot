@@ -1,0 +1,8 @@
+# Entorno y secretos
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# VS Code (opcional)
+.vscode/

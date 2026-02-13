@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Asistente Mecánico</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Asistente Mecánico</h1>
+      <p>Diagnóstico inicial. No sustituye a un taller.</p>
+    </header>
+
+    <!-- Botones rápidos -->
+    <div class="quick">
+      <button type="button" class="chip" data-text="Mi auto no enciende">🚫 No enciende</button>
+      <button type="button" class="chip" data-text="Mi auto se calienta">🌡️ Se calienta</button>
+      <button type="button" class="chip" data-text="Tengo problemas con los frenos">🛑 Frenos</button>
+      <button type="button" class="chip" data-text="Escucho un ruido extraño">🔊 Ruidos</button>
+      <button type="button" class="chip" data-text="Se prendió la luz de check engine">⚠️ Check Engine</button>
+
+      <button type="button" id="clear" class="chip danger">🧹 Limpiar chat</button>
+    </div>
+
+    <main id="chat" class="chat"></main>
+
+    <form id="form" class="composer">
+      <input id="input" type="text" placeholder="Describe el problema del coche..." autocomplete="off" />
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
